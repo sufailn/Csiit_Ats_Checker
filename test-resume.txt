@@ -1,0 +1,12 @@
+﻿John Doe
+Software Engineer
+
+Skills:
+- JavaScript
+- React
+- Node.js
+- Python
+
+Experience:
+- 3 years at TechCorp as Full Stack Developer
+- Built web applications using React and Node.js

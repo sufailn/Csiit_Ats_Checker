@@ -1,0 +1,26 @@
+{
+    "functions": {
+        "app/api/**/*.ts": {
+            "maxDuration": 45,
+            "memory": 1536
+        },
+        "app/api/resume/analyze/route.ts": {
+            "maxDuration": 60,
+            "memory": 2048
+        }
+    },
+    "env": {
+        "PRISMA_GENERATE_DATAPROXY": "true",
+        "NODE_OPTIONS": "--max-old-space-size=2048"
+    },
+    "build": {
+        "env": {
+            "NPM_CONFIG_UNSAFE_PERM": "true",
+            "NODE_OPTIONS": "--max-old-space-size=2048"
+        }
+    },
+    "regions": [
+        "iad1"
+    ],
+    "buildCommand": "prisma generate && next build"
+}

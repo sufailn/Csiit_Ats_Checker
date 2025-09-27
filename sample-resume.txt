@@ -1,0 +1,30 @@
+John Doe
+Software Engineer
+johndoe@email.com | (555) 123-4567
+
+EXPERIENCE
+Senior Software Engineer | Tech Corp | 2020-2024
+• Developed scalable web applications using React and Node.js
+• Led a team of 5 developers in agile environment
+• Implemented automated testing and CI/CD pipelines
+• Reduced application load time by 40% through optimization
+
+Software Engineer | StartupXYZ | 2018-2020  
+• Built responsive frontend interfaces with HTML, CSS, and JavaScript
+• Collaborated with designers to translate mockups into functional UI
+• Integrated RESTful APIs and implemented user authentication
+• Maintained code quality through peer reviews and testing
+
+EDUCATION
+Bachelor's Degree in Computer Science
+University of Technology | 2014-2018
+
+SKILLS
+Programming Languages: JavaScript, Python, HTML, CSS, React
+Tools & Technologies: Git, Docker, AWS, Node.js, MongoDB
+Methodologies: Agile, Scrum, Test-Driven Development
+
+PROJECTS
+E-commerce Platform - Full-stack web application with payment integration
+Task Management System - React-based project management tool
+API Gateway - Microservices architecture with authentication
